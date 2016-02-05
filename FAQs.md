@@ -8,6 +8,12 @@ Enable modulation for a modulator by clicking the Helm icon next to it. For exam
 
 Parameters that can be modulated will subsequently be highlighted in green.
 
+![Parameters to be modulated by MONO LFO 1](http://i.imgur.com/BIEXAWO.png)
+
 Adjust the highlighted parameters, and they will be modulated by the modulator.
 
-Click the Helm icon again to exit the modulation editing mode.
+![Modulated oscillator tuning](http://i.imgur.com/Ak12YAS.png)
+
+Click the Helm icon again to exit the modulation editing mode. The bottom of the Helm icon will be green if the modulator is modulating anything.
+
+![Active MONO LFO 1](http://i.imgur.com/VwurmS3.png)
