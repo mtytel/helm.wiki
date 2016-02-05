@@ -6,7 +6,7 @@ Enable modulation for a modulator by clicking the Helm icon next to it. For exam
 
 ![MONO LFO 1 Helm icon](http://i.imgur.com/9L9go60.png)
 
-Parameters that can be modulated will subsequently be highlighted in green.
+Parameters that can be modulated by that modulator will subsequently be highlighted in green.
 
 ![Parameters to be modulated by MONO LFO 1](http://i.imgur.com/BIEXAWO.png)
 
