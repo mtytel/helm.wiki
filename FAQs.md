@@ -14,6 +14,6 @@ Adjust the highlighted parameters, and they will be modulated by the modulator. 
 
 ![Modulated oscillator transpose](http://i.imgur.com/Ak12YAS.png)
 
-Click the Helm icon again to exit the modulation editing mode. The bottom of the Helm icon will be green if the modulator is modulating anything.
+Click the modulator's Helm icon again to exit the modulation editing mode. The bottom of the Helm icon will be green if the modulator is modulating anything.
 
 ![Active MONO LFO 1](http://i.imgur.com/VwurmS3.png)
