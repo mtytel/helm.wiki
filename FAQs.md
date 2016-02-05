@@ -10,9 +10,9 @@ Parameters that can be modulated will subsequently be highlighted in green.
 
 ![Parameters to be modulated by MONO LFO 1](http://i.imgur.com/BIEXAWO.png)
 
-Adjust the highlighted parameters, and they will be modulated by the modulator.
+Adjust the highlighted parameters, and they will be modulated by the modulator. For example, here, transpose for oscillator 1 is being modulated by MONO LFO 1:
 
-![Modulated oscillator tuning](http://i.imgur.com/Ak12YAS.png)
+![Modulated oscillator transpose](http://i.imgur.com/Ak12YAS.png)
 
 Click the Helm icon again to exit the modulation editing mode. The bottom of the Helm icon will be green if the modulator is modulating anything.
 
